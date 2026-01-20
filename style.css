@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    text-align: center;
+}
+body {
+    background:burlywood;
+}  
+.Guitar {
+    padding: 2%;
+    font-style: italic;
+    font-size: 20px;
+    color: rgb(231, 223, 223);
+    background-color: rgb(95, 75, 75);
+    box-shadow: 0px 4px 10px rgba(0, 0,0, 0.3);
+}
+h1 {
+    margin-left: -1500px;
+}
